@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "2",
+  "prd": null,
+  "overview": {
+    "summary": "Add a multiply(a, b) function to calc.py with a unit test."
+  },
+  "stories": [
+    {
+      "id": "S01",
+      "name": "Multiply function",
+      "dependsOn": [],
+      "status": "pending",
+      "fis": "s01-multiply.md",
+      "completedTaskIds": [],
+      "scope": "Add multiply(a, b) to calc.py and a unit test in test_calc.py.",
+      "sourceRefs": []
+    }
+  ]
+}
