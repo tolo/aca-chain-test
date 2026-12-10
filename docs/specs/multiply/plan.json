@@ -9,9 +9,9 @@
       "id": "S01",
       "name": "Multiply function",
       "dependsOn": [],
-      "status": "pending",
+      "status": "done",
       "fis": "s01-multiply.md",
-      "completedTaskIds": [],
+      "completedTaskIds": ["TI01", "TI02"],
       "scope": "Add multiply(a, b) to calc.py and a unit test in test_calc.py.",
       "sourceRefs": []
     }
