@@ -57,3 +57,8 @@
   - Follow `test_calc.py#CalcTest.test_subtract`; import `multiply` alongside `add`, `subtract`.
   - **Verify**: `cmd: python3 -m unittest -v` – exit 0, both new tests listed as passing
   - **SATISFIES**: S01, S02
+
+
+## Implementation Observations
+
+- Reviewed: no subagent review spawned; own diff pass against the FIS found nothing. Tests were written first and failed (ImportError) before `multiply` was added.

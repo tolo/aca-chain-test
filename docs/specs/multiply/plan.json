@@ -11,9 +11,13 @@
       "id": "S01",
       "name": "Multiply Function",
       "dependsOn": [],
-      "status": "pending",
+      "status": "done",
       "fis": "s01-multiply-function.md",
-      "completedTaskIds": [],
+      "completedTaskIds": ["TI01", "TI02"],
+      "verified": {
+        "at": "2026-12-16T00:00Z",
+        "summary": "python3 -m unittest -v -> exit=0, Ran 4 tests, OK"
+      },
       "scope": "Add multiply(a, b) to calc.py with unit tests in test_calc.py.",
       "sourceRefs": [],
       "provenance": null,
